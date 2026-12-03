@@ -1,0 +1,5 @@
+# Versões principais utilizadas no ambiente de desenvolvimento em dezembro de 2026.
+# Dependências indiretas continuam sendo resolvidas pelo pip.
+PySide6==6.12.0
+python-vlc==3.0.21203
+keyring==25.7.0
