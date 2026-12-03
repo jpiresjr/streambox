@@ -17,6 +17,18 @@ O Streambox **não fornece canais, listas, filmes, séries ou acesso a provedore
 
 Algumas informações, como capas, sinopses, episódios e programação, dependem dos dados fornecidos pela fonte.
 
+## Capturas de tela
+
+As imagens mostram a interface do aplicativo com dados fictícios de demonstração; nenhuma lista ou credencial real é exibida.
+
+**Tela inicial**
+
+![Tela inicial do Streambox com conteúdo de demonstração](docs/screenshots/inicio.png)
+
+**TV ao vivo**
+
+![Tela de TV do Streambox com canais de demonstração](docs/screenshots/tv.png)
+
 ## Requisitos
 
 - Linux com ambiente gráfico. O desenvolvimento e os testes locais foram feitos no Ubuntu 24.04.
@@ -42,11 +54,11 @@ O comando pode solicitar sua senha de usuário. Durante a digitação, o termina
 
 ### 2. Baixe o projeto
 
-Depois que o projeto for publicado no GitHub, substitua o endereço abaixo pelo endereço real do seu repositório:
+Clone o repositório e entre na pasta criada:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-cd SEU-REPOSITORIO
+git clone https://github.com/jpiresjr/streambox.git
+cd streambox
 ```
 
 Se você já baixou ou extraiu o projeto, abra o terminal dentro da pasta que contém o arquivo `main.py` e continue a partir do próximo passo.
@@ -95,12 +107,12 @@ deactivate
 Nas próximas vezes, não é necessário repetir toda a instalação. Abra um terminal, entre na pasta do projeto, ative o ambiente e execute o aplicativo:
 
 ```bash
-cd /caminho/para/SEU-REPOSITORIO
+cd /caminho/para/streambox
 source .venv/bin/activate
 python main.py
 ```
 
-Substitua `/caminho/para/SEU-REPOSITORIO` pelo caminho real no seu computador.
+Substitua `/caminho/para/streambox` pelo caminho real no seu computador.
 
 ## Primeiro uso
 
@@ -160,3 +172,7 @@ requirements-tested.txt Versões principais usadas no desenvolvimento
 ```
 
 Este é um projeto de estudo e continua em evolução.
+
+## Licença
+
+Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para os termos completos.
